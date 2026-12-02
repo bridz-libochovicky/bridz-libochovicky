@@ -1,0 +1,475 @@
+Libochovicky 12/2/2026
+
+2 Table 30 Board Howell Movement  
+   Received 60 of 60 scores.
+
+Club results:
+==================================================================
+Rank Pair Names [OVERALL]                             Bds    XImpC
+==================================================================
+  1    4  Jiri Cervenka & Zdenek Muzik                 30    37.00
+  2    2  Boris Kubicek & Jan Malinsky                 30    15.00
+  3    3  Jolana Hejduková & Zdenek Lastovicka         30    -5.00
+  4    1  Tomas Fort & Eva Fortova                     30   -47.00
+==================================================================
+(printed 10:21:14 PM 12/2/2026 PairsScorer8.1.3(c) JAS
+
+
+Results compared to an external tournament:
+==================================================================
+Rank Pair Names [OVERALL]                             Bds  ButlerN
+==================================================================
+  1    4  Jiri Cervenka & Zdenek Muzik                 30    23.00
+  2    2  Boris Kubicek & Jan Malinsky                 30    16.00
+  3    3  Jolana Hejduková & Zdenek Lastovicka         30    -8.00
+  4    1  Tomas Fort & Eva Fortova                     30   -31.00
+==================================================================
+
+
+========================================================
+BOARD 1                                                 
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  2   3  3NT+2     N          460             0        0  Boris Kubicek & Jan Malinsky                Jolana Hejduková & Zdenek Lastovicka        
+  4   1  3NT+2     N          460             0        0  Jiri Cervenka & Zdenek Muzik                Tomas Fort & Eva Fortova                    
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 2                                                 
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  2   3  4H-1      E           50            12      -12  Boris Kubicek & Jan Malinsky                Jolana Hejduková & Zdenek Lastovicka        
+  4   1  4Hx+1     E               690      -12       12  Jiri Cervenka & Zdenek Muzik                Tomas Fort & Eva Fortova                    
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 3                                                 
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  2   3  3NT+1     E               630      -13       13  Boris Kubicek & Jan Malinsky                Jolana Hejduková & Zdenek Lastovicka        
+  4   1  4S-2      E          200            13      -13  Jiri Cervenka & Zdenek Muzik                Tomas Fort & Eva Fortova                    
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 4                                                 
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  2   3  4H=       N          620             0        0  Boris Kubicek & Jan Malinsky                Jolana Hejduková & Zdenek Lastovicka        
+  4   1  4H=       N          620             0        0  Jiri Cervenka & Zdenek Muzik                Tomas Fort & Eva Fortova                    
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 5                                                 
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  2   3  2S+3      W               200        0        0  Boris Kubicek & Jan Malinsky                Jolana Hejduková & Zdenek Lastovicka        
+  4   1  3S+2      W               200        0        0  Jiri Cervenka & Zdenek Muzik                Tomas Fort & Eva Fortova                    
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 6                                                 
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  2   3  4S-2      N               100       -5        5  Boris Kubicek & Jan Malinsky                Jolana Hejduková & Zdenek Lastovicka        
+  4   1  5H-1      E          100             5       -5  Jiri Cervenka & Zdenek Muzik                Tomas Fort & Eva Fortova                    
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 7                                                 
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  2   3  6NT-1     S               100      -13       13  Boris Kubicek & Jan Malinsky                Jolana Hejduková & Zdenek Lastovicka        
+  4   1  5H=       N          650            13      -13  Jiri Cervenka & Zdenek Muzik                Tomas Fort & Eva Fortova                    
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 8                                                 
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  2   3  3H-1      W           50             3       -3  Boris Kubicek & Jan Malinsky                Jolana Hejduková & Zdenek Lastovicka        
+  4   1  4S-1      N                50       -3        3  Jiri Cervenka & Zdenek Muzik                Tomas Fort & Eva Fortova                    
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 9                                                 
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  2   3  4S-2      N               100       -2        2  Boris Kubicek & Jan Malinsky                Jolana Hejduková & Zdenek Lastovicka        
+  4   1  4S-1      N                50        2       -2  Jiri Cervenka & Zdenek Muzik                Tomas Fort & Eva Fortova                    
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 10                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  2   3  1S=       W                80        2       -2  Boris Kubicek & Jan Malinsky                Jolana Hejduková & Zdenek Lastovicka        
+  4   1  1S+2      W               140       -2        2  Jiri Cervenka & Zdenek Muzik                Tomas Fort & Eva Fortova                    
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 11                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  3   1  5Dx-2     S               300       -5        5  Jolana Hejduková & Zdenek Lastovicka        Tomas Fort & Eva Fortova                    
+  4   2  5D-2      N               100        5       -5  Jiri Cervenka & Zdenek Muzik                Boris Kubicek & Jan Malinsky                
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 12                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  3   1  3NT-1     E           50            -2        2  Jolana Hejduková & Zdenek Lastovicka        Tomas Fort & Eva Fortova                    
+  4   2  3NT-2     E          100             2       -2  Jiri Cervenka & Zdenek Muzik                Boris Kubicek & Jan Malinsky                
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 13                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  3   1  4S-2      W          200            14      -14  Jolana Hejduková & Zdenek Lastovicka        Tomas Fort & Eva Fortova                    
+  4   2  4Hx-3     N               800      -14       14  Jiri Cervenka & Zdenek Muzik                Boris Kubicek & Jan Malinsky                
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 14                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  3   1  3NT=      E               400       -7        7  Jolana Hejduková & Zdenek Lastovicka        Tomas Fort & Eva Fortova                    
+  4   2  2H-2      N               100        7       -7  Jiri Cervenka & Zdenek Muzik                Boris Kubicek & Jan Malinsky                
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 15                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  3   1  3S-2      S               200       -8        8  Jolana Hejduková & Zdenek Lastovicka        Tomas Fort & Eva Fortova                    
+  4   2  3S=       S          140             8       -8  Jiri Cervenka & Zdenek Muzik                Boris Kubicek & Jan Malinsky                
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 16                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  3   1  2D-1      N                50       10      -10  Jolana Hejduková & Zdenek Lastovicka        Tomas Fort & Eva Fortova                    
+  4   2  3NTx-3    N               500      -10       10  Jiri Cervenka & Zdenek Muzik                Boris Kubicek & Jan Malinsky                
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 17                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  3   1  2S-1      E           50             4       -4  Jolana Hejduková & Zdenek Lastovicka        Tomas Fort & Eva Fortova                    
+  4   2  2S=       E               110       -4        4  Jiri Cervenka & Zdenek Muzik                Boris Kubicek & Jan Malinsky                
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 18                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  3   1  2H-1      S               100       -5        5  Jolana Hejduková & Zdenek Lastovicka        Tomas Fort & Eva Fortova                    
+  4   2  3D=       N          110             5       -5  Jiri Cervenka & Zdenek Muzik                Boris Kubicek & Jan Malinsky                
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 19                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  3   1  3NT-2     W          200             1       -1  Jolana Hejduková & Zdenek Lastovicka        Tomas Fort & Eva Fortova                    
+  4   2  2H+2      N          170            -1        1  Jiri Cervenka & Zdenek Muzik                Boris Kubicek & Jan Malinsky                
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 20                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  3   1  3S-2      E          200             3       -3  Jolana Hejduková & Zdenek Lastovicka        Tomas Fort & Eva Fortova                    
+  4   2  4C-1      W          100            -3        3  Jiri Cervenka & Zdenek Muzik                Boris Kubicek & Jan Malinsky                
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 21                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  1   2  3S-1      N               100       -6        6  Tomas Fort & Eva Fortova                    Boris Kubicek & Jan Malinsky                
+  4   3  3S=       N          140             6       -6  Jiri Cervenka & Zdenek Muzik                Jolana Hejduková & Zdenek Lastovicka        
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 22                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  1   2  4Hx-2     S               300      -12       12  Tomas Fort & Eva Fortova                    Boris Kubicek & Jan Malinsky                
+  4   3  3NT-4     W          400            12      -12  Jiri Cervenka & Zdenek Muzik                Jolana Hejduková & Zdenek Lastovicka        
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 23                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  1   2  4H+3      S          710             0        0  Tomas Fort & Eva Fortova                    Boris Kubicek & Jan Malinsky                
+  4   3  4H+3      N          710             0        0  Jiri Cervenka & Zdenek Muzik                Jolana Hejduková & Zdenek Lastovicka        
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 24                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  1   2  6D=       E               920      -10       10  Tomas Fort & Eva Fortova                    Boris Kubicek & Jan Malinsky                
+  4   3  3NT+2     W               460       10      -10  Jiri Cervenka & Zdenek Muzik                Jolana Hejduková & Zdenek Lastovicka        
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 25                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  1   2  3NT+3     E               690       -2        2  Tomas Fort & Eva Fortova                    Boris Kubicek & Jan Malinsky                
+  4   3  5D+1      W               620        2       -2  Jiri Cervenka & Zdenek Muzik                Jolana Hejduková & Zdenek Lastovicka        
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 26                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  1   2  2H-1      E          100             5       -5  Tomas Fort & Eva Fortova                    Boris Kubicek & Jan Malinsky                
+  4   3  2S=       W               110       -5        5  Jiri Cervenka & Zdenek Muzik                Jolana Hejduková & Zdenek Lastovicka        
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 27                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  1   2  3NT=      S          400             0        0  Tomas Fort & Eva Fortova                    Boris Kubicek & Jan Malinsky                
+  4   3  3NT=      S          400             0        0  Jiri Cervenka & Zdenek Muzik                Jolana Hejduková & Zdenek Lastovicka        
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 28                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  1   2  3D+2      N          150             0        0  Tomas Fort & Eva Fortova                    Boris Kubicek & Jan Malinsky                
+  4   3  3S-3      W          150             0        0  Jiri Cervenka & Zdenek Muzik                Jolana Hejduková & Zdenek Lastovicka        
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 29                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  1   2  3C+2      E               150       -6        6  Tomas Fort & Eva Fortova                    Boris Kubicek & Jan Malinsky                
+  4   3  2H=       N          110             6       -6  Jiri Cervenka & Zdenek Muzik                Jolana Hejduková & Zdenek Lastovicka        
+========================================================
+
+
+Session 1 Section A
+========================================================
+BOARD 30                                                
+ NS  EW  Contract Dec Lead    NS+  NS-    XIMPs    XIMPs  NS                                          EW
+========================================================
+  1   2  1Hx-2     E          300             5       -5  Tomas Fort & Eva Fortova                    Boris Kubicek & Jan Malinsky                
+  4   3  2D+2      N          130            -5        5  Jiri Cervenka & Zdenek Muzik                Jolana Hejduková & Zdenek Lastovicka        
+========================================================
+
+
+
+==============================================================================================
+PAIR 1 TOMAS FORT-EVA FORTOVA                                                                 
+Libochovicky 12/2/2026 Session 1  Section A                             
+XImps/F-Comps -47    Session Rank 4                                                           
+==============================================================================================
+Bd Vul Dir Contract By Lead Score  XImps  /Round   Opps
+ 1 -    EW  3NT+2    N       -460      0     -16   Jiri Cervenka/Zdenek Muzik
+ 2 NS   EW  4Hx+1    E        690     12
+ 3 EW   EW  4S-2     E       -200    -13
+ 4 All  EW  4H=      N       -620      0
+ 5 NS   EW  3S+2     W        200      0
+ 6 EW   EW  5H-1     E       -100     -5
+ 7 All  EW  5H=      N       -650    -13
+ 8 -    EW  4S-1     N         50      3
+ 9 EW   EW  4S-1     N         50     -2
+10 All  EW  1S+2     W        140      2
+11 -    EW  5Dx-2    S        300      5      -5   Jolana Hejduková/Zdenek Lastovicka
+12 NS   EW  3NT-1    E        -50      2
+13 All  EW  4S-2     W       -200    -14
+14 -    EW  3NT=     E        400      7
+15 NS   EW  3S-2     S        200      8
+16 EW   EW  2D-1     N         50    -10
+17 -    EW  2S-1     E        -50     -4
+18 NS   EW  2H-1     S        100      5
+19 EW   EW  3NT-2    W       -200     -1
+20 All  EW  3S-2     E       -200     -3
+21 NS   NS  3S-1     N       -100     -6     -26   Boris Kubicek/Jan Malinsky
+22 EW   NS  4Hx-2    S       -300    -12
+23 All  NS  4H+3     S        710      0
+24 -    NS  6D=      E       -920    -10
+25 EW   NS  3NT+3    E       -690     -2
+26 All  NS  2H-1     E        100      5
+27 -    NS  3NT=     S        400      0
+28 NS   NS  3D+2     N        150      0
+29 All  NS  3C+2     E       -150     -6
+30 -    NS  1Hx-2    E        300      5
+
+==============================================================================================
+PAIR 2 BORIS KUBICEK-JAN MALINSKY                                                             
+Libochovicky 12/2/2026 Session 1  Section A                             
+XImps/F-Comps 15     Session Rank 2                                                           
+==============================================================================================
+Bd Vul Dir Contract By Lead Score  XImps  /Round   Opps
+ 1 -    NS  3NT+2    N        460      0     -16   Jolana Hejduková/Zdenek Lastovicka
+ 2 NS   NS  4H-1     E         50     12
+ 3 EW   NS  3NT+1    E       -630    -13
+ 4 All  NS  4H=      N        620      0
+ 5 NS   NS  2S+3     W       -200      0
+ 6 EW   NS  4S-2     N       -100     -5
+ 7 All  NS  6NT-1    S       -100    -13
+ 8 -    NS  3H-1     W         50      3
+ 9 EW   NS  4S-2     N       -100     -2
+10 All  NS  1S=      W        -80      2
+11 -    EW  5D-2     N        100     -5       5   Jiri Cervenka/Zdenek Muzik
+12 NS   EW  3NT-2    E       -100     -2
+13 All  EW  4Hx-3    N        800     14
+14 -    EW  2H-2     N        100     -7
+15 NS   EW  3S=      S       -140     -8
+16 EW   EW  3NTx-3   N        500     10
+17 -    EW  2S=      E        110      4
+18 NS   EW  3D=      N       -110     -5
+19 EW   EW  2H+2     N       -170      1
+20 All  EW  4C-1     W       -100      3
+21 NS   EW  3S-1     N        100      6      26   Tomas Fort/Eva Fortova
+22 EW   EW  4Hx-2    S        300     12
+23 All  EW  4H+3     S       -710      0
+24 -    EW  6D=      E        920     10
+25 EW   EW  3NT+3    E        690      2
+26 All  EW  2H-1     E       -100     -5
+27 -    EW  3NT=     S       -400      0
+28 NS   EW  3D+2     N       -150      0
+29 All  EW  3C+2     E        150      6
+30 -    EW  1Hx-2    E       -300     -5
+
+==============================================================================================
+PAIR 3 JOLANA HEJDUKOVÁ-ZDENEK LASTOVICKA                                                     
+Libochovicky 12/2/2026 Session 1  Section A                             
+XImps/F-Comps -5     Session Rank 3                                                           
+==============================================================================================
+Bd Vul Dir Contract By Lead Score  XImps  /Round   Opps
+ 1 -    EW  3NT+2    N       -460      0      16   Boris Kubicek/Jan Malinsky
+ 2 NS   EW  4H-1     E        -50    -12
+ 3 EW   EW  3NT+1    E        630     13
+ 4 All  EW  4H=      N       -620      0
+ 5 NS   EW  2S+3     W        200      0
+ 6 EW   EW  4S-2     N        100      5
+ 7 All  EW  6NT-1    S        100     13
+ 8 -    EW  3H-1     W        -50     -3
+ 9 EW   EW  4S-2     N        100      2
+10 All  EW  1S=      W         80     -2
+11 -    NS  5Dx-2    S       -300     -5       5   Tomas Fort/Eva Fortova
+12 NS   NS  3NT-1    E         50     -2
+13 All  NS  4S-2     W        200     14
+14 -    NS  3NT=     E       -400     -7
+15 NS   NS  3S-2     S       -200     -8
+16 EW   NS  2D-1     N        -50     10
+17 -    NS  2S-1     E         50      4
+18 NS   NS  2H-1     S       -100     -5
+19 EW   NS  3NT-2    W        200      1
+20 All  NS  3S-2     E        200      3
+21 NS   EW  3S=      N       -140     -6     -26   Jiri Cervenka/Zdenek Muzik
+22 EW   EW  3NT-4    W       -400    -12
+23 All  EW  4H+3     N       -710      0
+24 -    EW  3NT+2    W        460    -10
+25 EW   EW  5D+1     W        620     -2
+26 All  EW  2S=      W        110      5
+27 -    EW  3NT=     S       -400      0
+28 NS   EW  3S-3     W       -150      0
+29 All  EW  2H=      N       -110     -6
+30 -    EW  2D+2     N       -130      5
+
+==============================================================================================
+PAIR 4 JIRI CERVENKA-ZDENEK MUZIK                                                             
+Libochovicky 12/2/2026 Session 1  Section A                             
+XImps/F-Comps 37     Session Rank 1                                                           
+==============================================================================================
+Bd Vul Dir Contract By Lead Score  XImps  /Round   Opps
+ 1 -    NS  3NT+2    N        460      0      16   Tomas Fort/Eva Fortova
+ 2 NS   NS  4Hx+1    E       -690    -12
+ 3 EW   NS  4S-2     E        200     13
+ 4 All  NS  4H=      N        620      0
+ 5 NS   NS  3S+2     W       -200      0
+ 6 EW   NS  5H-1     E        100      5
+ 7 All  NS  5H=      N        650     13
+ 8 -    NS  4S-1     N        -50     -3
+ 9 EW   NS  4S-1     N        -50      2
+10 All  NS  1S+2     W       -140     -2
+11 -    NS  5D-2     N       -100      5      -5   Boris Kubicek/Jan Malinsky
+12 NS   NS  3NT-2    E        100      2
+13 All  NS  4Hx-3    N       -800    -14
+14 -    NS  2H-2     N       -100      7
+15 NS   NS  3S=      S        140      8
+16 EW   NS  3NTx-3   N       -500    -10
+17 -    NS  2S=      E       -110     -4
+18 NS   NS  3D=      N        110      5
+19 EW   NS  2H+2     N        170     -1
+20 All  NS  4C-1     W        100     -3
+21 NS   NS  3S=      N        140      6      26   Jolana Hejduková/Zdenek Lastovicka
+22 EW   NS  3NT-4    W        400     12
+23 All  NS  4H+3     N        710      0
+24 -    NS  3NT+2    W       -460     10
+25 EW   NS  5D+1     W       -620      2
+26 All  NS  2S=      W       -110     -5
+27 -    NS  3NT=     S        400      0
+28 NS   NS  3S-3     W        150      0
+29 All  NS  2H=      N        110      6
+30 -    NS  2D+2     N        130     -5
